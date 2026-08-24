@@ -1,0 +1,6 @@
+{
+  "name": "PulseCare Health Management",
+  "description": "Comprehensive healthcare management system featuring Google & credential authentication, role-based access control (Admin & Team Member), patient records tracking, appointment scheduling, smart Excel/CSV batch import, and AI clinical assistant.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
