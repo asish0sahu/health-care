@@ -2,7 +2,7 @@
 
 PulseCare is a modern healthcare web application designed to streamline patient care, management, and health tracking. Built for speed and reliability, it leverages a modern TypeScript stack powered by Bun.
 
-🚀 **Live Demo:** [health-care-blue-ten.vercel.app](https://health-care-blue-ten.vercel.app)
+🚀 **Live Demo:** [health-care-blue-ten.vercel.app](health-care-01.vercel.app)
 
 ---
 
